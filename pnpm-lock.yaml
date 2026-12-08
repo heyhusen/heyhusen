@@ -64,8 +64,8 @@ importers:
         specifier: ^1.0.0
         version: 1.0.0
       astro-heroicons:
-        specifier: 2.1.5-1
-        version: 2.1.5-1
+        specifier: 2.2.0
+        version: 2.2.0
       wrangler:
         specifier: ^4.168.0
         version: 4.168.0(@types/node@24.13.3)
@@ -1257,8 +1257,8 @@ packages:
   astro-feather@1.0.0:
     resolution: {integrity: sha512-PVIDwuKOv+sw/pqYysOVY4m77fUOYEKBn8R4l280muXXUuYZUoPRFYx8WoAigI+Yp3cKFY5pJecmtyT4RCnblA==}
 
-  astro-heroicons@2.1.5-1:
-    resolution: {integrity: sha512-Ciy8T7YkH+ZIIUR6czHH8FG/tpI1jGpbUQhlRjB0bi9FTy3gZ1YoQqNhteGeZQHmak+t1GTwfr3b/Vv5ls7Wiw==}
+  astro-heroicons@2.2.0:
+    resolution: {integrity: sha512-sUqzihFuBbBvFDzgHEUPX/TBvS2eTfymU6Zeoqa9DpAAmNOc6nEcgEdYBt3YMd1CE6u9JlNEjvSUYisE51jYSA==}
 
   astro-seo@1.2.0:
     resolution: {integrity: sha512-ZqS2ZLKJ9GZwcONho9W95xkGBWuPpikTsMBzjuq/6CKtKUEgMDbSZkoLwoZsmLVq/p52T4z7JwgjC3AtMg7Trg==}
@@ -3586,7 +3586,7 @@ snapshots:
 
   astro-feather@1.0.0: {}
 
-  astro-heroicons@2.1.5-1: {}
+  astro-heroicons@2.2.0: {}
 
   astro-seo@1.2.0: {}
 
