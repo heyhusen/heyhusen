@@ -12,7 +12,7 @@
 	"dependencies": {
 		"@astrojs/check": "^0.9.9",
 		"@astrojs/rss": "^4.0.20",
-		"@astrojs/sitemap": "^3.7.7",
+		"@astrojs/sitemap": "^3.7.8",
 		"@tailwindcss/vite": "^4.3.2",
 		"@types/react": "^19.3.4",
 		"@types/react-dom": "^19.3.0",
